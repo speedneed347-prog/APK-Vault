@@ -1,0 +1,6 @@
+{
+  "name": "APK Vault",
+  "description": "Android APK manager with SHA-256 verification, signature inspection, native PackageInstaller workflows, split APK support, and modular virtualization feasibility diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

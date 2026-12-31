@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="vault_apks" />
+        <exclude domain="file" path="vault_icons" />
+        <exclude domain="file" path="virtual_envs" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="vault_apks" />
+        <exclude domain="file" path="vault_icons" />
+    </device-transfer>
+</data-extraction-rules>
